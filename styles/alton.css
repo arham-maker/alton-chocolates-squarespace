@@ -2779,7 +2779,7 @@ input.sqs-search-page-input {
   letter-spacing: 0.1em !important;
   text-transform: uppercase !important;
 }
-.btn--terracotta { background: #A9705E !important; color: #F5F2EC !important; }
+.btn--terracotta { background: #00172F !important; color: #F5F2EC !important; }
 .btn--olive { background: #626145 !important; color: #F5F2EC !important; }
 @media (max-width: 900px) {
   .site-header__toggle { display: flex !important; }
