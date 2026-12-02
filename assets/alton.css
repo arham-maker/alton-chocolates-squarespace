@@ -161,6 +161,14 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* home btn */
+
+a.btn.btn--terracotta {
+    color: #F9F1E3 !important;
+}
+
+
+
 img {
   max-width: 100%;
   height: auto;

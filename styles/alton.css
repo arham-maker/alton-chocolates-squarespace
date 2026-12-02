@@ -173,6 +173,10 @@ a {
   transition: opacity 0.25s ease, color 0.25s ease;
 }
 
+a.btn.btn--terracotta {
+    color: white !important;
+}
+
 a:hover {
   opacity: 0.75;
 }
