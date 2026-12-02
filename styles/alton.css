@@ -173,8 +173,8 @@ a {
   transition: opacity 0.25s ease, color 0.25s ease;
 }
 
-a.btn.btn--terracotta {
-    color: white !important;
+.alton-editable__fallback a.btn.btn--terracotta {
+    color: #fff !important;
 }
 
 a:hover {

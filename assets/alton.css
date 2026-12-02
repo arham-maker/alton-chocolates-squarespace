@@ -163,8 +163,8 @@ body {
 
 /* home btn */
 
-a.btn.btn--terracotta {
-    color: #F9F1E3 !important;
+.alton-editable__fallback a.btn.btn--terracotta {
+    color: #fff !important;
 }
 
 
