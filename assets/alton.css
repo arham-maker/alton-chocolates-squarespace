@@ -299,6 +299,10 @@ h6 {
   color: #2F1A0D;
 }
 
+h2#sweeter-heading {
+    color: #00172F !important;
+}
+
 .body-lg {
   font-family: "Poppins", "Helvetica Neue", Arial, sans-serif;
   font-weight: 400;
