@@ -17,7 +17,7 @@
           <p class="label">Sample text goes here</p>
           <h1 id="home-hero-heading" class="heading-xl">Chocolate,<br>Composed.</h1>
         </div>
-        <p class="body-lg">lorem ipsum dolor sit amet consectetur. Feugiat non vitae neque nisl.</p>
+        <p class="body-lg">lorem no ipsum dolor sit amet consectetur. Feugiat non vitae neque nisl.</p>
         <div>
           <a class="btn btn--terracotta" href="/shop">
             Shop Bonbons
